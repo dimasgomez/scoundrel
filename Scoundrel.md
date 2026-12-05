@@ -10,7 +10,7 @@ source: http://stfj.net/art/2011/Scoundrel.pdf
 
 version 1.0 August 15th, 2011  
 
--- A Single Player Rogue-like Card Game by Zach Gage and Kurt Bieg
+*A Single Player Rogue-like Card Game by Zach Gage and Kurt Bieg*
 
 ## Setup
 
